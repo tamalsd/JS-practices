@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+         <script>
+            function addFunctionality(){
+                const btn =document.getElementById("btn1");
+                btn.style.background="green";
+                document.body.style.background="red";
+                btn.style.display="block";
+            }
+
+            let fontsize=30;
+            function zoomIn(){
+                const para=document.getElementById("para1");
+                fontsize=fontsize+5;
+                para.style.fontSize=fontsize+"px";
+                console.log(fontsize);
+                console.log(typeof(para));
+
+            }
+            function zoomOut(){
+                const para2=document.getElementById("para1");
+                fontsize=fontsize-5;
+                para2.style.fontSize=fontsize+"px";
+                console.log(fontsize);
+                console.log(typeof(para2));
+
+            }
+
+        </script>
+
+    </head>
+    <body>
+        <button id="btn1" onclick="alert('Hellow there')">hellow</button>
+        <button id="btn2" onclick="addFunctionality()">change bacground color</button>
+        <p id="para1">font size checking</p>
+        <button id="btn3" onclick="zoomIn()">zoom IN</button>
+        <button id="btn4" onclick="zoomOut()">Zoom out</button>
+
+       
+    </body>
+</html>
